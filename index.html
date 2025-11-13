@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Tic Tac Toe</title>
+  </head>
+  <body>
+    <div class="form-container" id="formContainer">
+      <h2>Enter Player Names</h2>
+      <input type="text" id="player1Input" placeholder="Player 1 Name (X)" />
+      <input type="text" id="player2Input" placeholder="Player 2 Name (O)" />
+      <button onclick="startGame()">Start Game</button>
+    </div>
+    <div class="title " id="title">
+      <span> X </span><span> O</span> Game
+
+      <div id="turnMessage"></div>
+
+      <div class="players" id="players">
+        <p>Player 1 : <span id="player1"></span></p>
+        <p>Player 2 : <span id="player2"></span></p>
+      </div>
+    </div>
+    <div id="game" >
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+    </div>
+
+      <button id="restartBtn" onclick="restartGame()" style="display: block;">🔄 Restart Game</button>
+
+      <audio id="win" src="./audio/winning-218995.mp3"></audio>
+  </body>
+  
+  <script src="./script.js"></script>
+</html>
